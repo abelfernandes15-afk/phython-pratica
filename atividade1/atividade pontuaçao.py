@@ -3,7 +3,7 @@
 jogadores  = {}
 pontuação_inicial = {}
 
-for i  in  range ( 1 ):
+for i  in  range ( 5 ):
  nome  =  input ( 'digite nome do jogador:' )
  pontuação  =  input ( 'digite pontos:' )
  print ( f' { nome } : { pontuação } ' )
